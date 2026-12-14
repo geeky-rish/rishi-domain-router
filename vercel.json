@@ -1,0 +1,16 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/verdantia",
+      "destination": "/verdantia/",
+      "permanent": true
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/verdantia/:path*",
+      "destination": "https://geeky-rish.github.io/proj-verdantia.github.io/:path*"
+    }
+  ]
+}
